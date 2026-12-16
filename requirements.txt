@@ -1,0 +1,9 @@
+duckdb>=1.1
+pandas
+pyarrow
+numpy
+scikit-learn
+lightgbm
+fastapi
+uvicorn[standard]
+huggingface_hub
